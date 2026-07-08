@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <theme>dark</theme>
+        <documentTitle>E2E Test Automation Report</documentTitle>
+        <reportName>E-Commerce Test Suite</reportName>
+        <timeStampFormat>yyyy-MM-dd HH:mm:ss</timeStampFormat>
+        <encoding>UTF-8</encoding>
+        <protocol>https</protocol>
+        <addTestAttribute>true</addTestAttribute>
+        <viewStatusTooltip>true</viewStatusTooltip>
+        <chartVisibilityOnOpen>true</chartVisibilityOnOpen>
+        <autoCreateRelativePath>true</autoCreateRelativePath>
+    </configuration>
+</extentreports>
